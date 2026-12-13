@@ -91,7 +91,9 @@ export default async function RootLayout({
         }))
         .filter((x) => x.label && x.href)
     }
-    navTypographyStyle = siteTypographyStyle(navMod?.styles, 'items.label', FONT_MAP)
+    const navStyleKey =
+      Object.keys(navMod?.styles ?? {}).find((k) => /^items\.[^.]+\.label$/.test(k)) || 'items.label'
+    navTypographyStyle = siteTypographyStyle(navMod?.styles, navStyleKey, FONT_MAP)
   } catch {
     // Unadopted draft fallback safe
   }

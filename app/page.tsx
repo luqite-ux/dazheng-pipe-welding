@@ -65,7 +65,11 @@ export default async function HomePage() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Core Fabrication Portfolio"
-              title="Pipe Fitting Welding & Custom Assemblies"
+              title={
+                typeof overviewMod?.values?.heading === 'string' && overviewMod.values.heading
+                  ? overviewMod.values.heading
+                  : 'Pipe Fitting Welding & Custom Assemblies'
+              }
               description={
                 typeof overviewMod?.values?.description === 'string' && overviewMod.values.description
                   ? overviewMod.values.description
