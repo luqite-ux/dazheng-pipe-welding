@@ -120,6 +120,13 @@ export function HeroCarousel({
           </div>
         ))}
 
+        {isRightDarkZone && (
+          <div
+            aria-hidden
+            className="pointer-events-none absolute inset-y-0 right-0 z-[5] w-[62%] bg-gradient-to-l from-[#07153F]/88 via-[#07153F]/62 to-transparent"
+          />
+        )}
+
         <div className="relative z-10 mx-auto flex h-full max-w-7xl items-center px-8">
           <div
             className={

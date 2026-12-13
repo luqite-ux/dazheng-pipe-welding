@@ -39,7 +39,7 @@ export function SearchDialog({
           aria-label="Search products"
           className="rounded-full"
         />
-        <ul className="max-h-72 overflow-y-auto">
+        <ul className="max-h-72 overflow-y-auto overscroll-contain">
           {results.length === 0 && <li className="py-6 text-center text-sm text-muted-foreground">No matching products.</li>}
           {results.map((p) => (
             <li key={p.slug} className="border-b border-border last:border-0">

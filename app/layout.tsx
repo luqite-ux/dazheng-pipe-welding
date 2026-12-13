@@ -118,8 +118,13 @@ export default async function RootLayout({
   })
 
   return (
-    <html lang="en" className={`${_figtree.variable} bg-background`}>
+    <html lang="en" suppressHydrationWarning className={`${_figtree.variable} bg-background`}>
       <body className="bg-background font-sans text-foreground antialiased">
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "document.documentElement.dataset.motionReady='true';",
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: serializeJsonLd(orgWebsiteLd) }}

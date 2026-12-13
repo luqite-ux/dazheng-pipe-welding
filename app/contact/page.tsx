@@ -53,7 +53,7 @@ export default async function ContactPage() {
                 <div className="flex items-start gap-3">
                   <Mail className="mt-0.5 size-4 shrink-0 text-brand" />
                   <div>
-                    <dt className="text-xs text-muted-foreground">Email (Provisional Intake)</dt>
+                    <dt className="text-xs text-muted-foreground">Engineering &amp; Sales Email</dt>
                     <dd className="font-medium text-foreground">
                       <a href={`mailto:${catalog.tenant.email}`} className="hover:text-brand hover:underline">
                         {catalog.tenant.email}

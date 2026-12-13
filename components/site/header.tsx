@@ -188,7 +188,7 @@ export function SiteHeader({
                 <Menu className="size-5" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[88vw] max-w-sm overflow-y-auto bg-background">
+            <SheetContent side="right" className="w-[88vw] max-w-sm overflow-y-auto overscroll-contain bg-background">
               <SheetHeader>
                 <SheetTitle className="text-primary">Menu</SheetTitle>
               </SheetHeader>

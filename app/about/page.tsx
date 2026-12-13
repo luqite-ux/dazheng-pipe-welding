@@ -67,7 +67,7 @@ export default async function AboutPage() {
               <div key={kpi.label} className="p-6">
                 <p className="text-xs font-semibold uppercase tracking-wider text-brand">{kpi.label}</p>
                 <p className="mt-2 text-2xl font-semibold text-primary">
-                  {'to2' in kpi ? `${kpi.value}–${kpi.to2}${kpi.suffix}` : `${kpi.value.toLocaleString('en-US')}${'suffix' in kpi ? kpi.suffix : ''}`}
+                  {'to2' in kpi ? `${kpi.value}–${kpi.to2}${kpi.suffix}` : `${kpi.format === 'comma' ? kpi.value.toLocaleString('en-US') : String(kpi.value)}${'suffix' in kpi ? kpi.suffix : ''}`}
                 </p>
                 <p className="mt-1 text-xs text-muted-foreground">{kpi.sub}</p>
               </div>

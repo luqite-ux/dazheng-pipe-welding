@@ -99,7 +99,17 @@ export default async function HomePage() {
                     </div>
                     <p className="max-w-md text-sm text-muted-foreground">{category.description}</p>
                   </div>
-                  <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                  <div
+                    className={
+                      categoryProducts.length === 1
+                        ? 'mt-6 grid max-w-md gap-6'
+                        : categoryProducts.length === 2
+                          ? 'mt-6 grid gap-6 md:grid-cols-2'
+                          : categoryProducts.length === 3
+                            ? 'mt-6 grid gap-6 md:grid-cols-3'
+                            : 'mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-4'
+                    }
+                  >
                     {categoryProducts.map((product) => (
                       <ProductCard key={product.slug} product={product} />
                     ))}

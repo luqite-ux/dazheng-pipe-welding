@@ -65,6 +65,7 @@
   }
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
     background-color: #ffffff;
   }
   body {
@@ -79,14 +80,21 @@
 }
 
 .hq-reveal {
-  opacity: 0;
-  transform: translateY(18px);
+  opacity: 1;
+  transform: none;
   transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1), transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion-ready='true'] .hq-reveal:not([data-revealed='true']) {
+    opacity: 0;
+    transform: translateY(18px);
+  }
 }
 
 .hq-reveal[data-revealed='true'] {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 @media (max-width: 1023.98px) {

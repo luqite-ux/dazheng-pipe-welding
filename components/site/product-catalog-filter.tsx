@@ -77,7 +77,17 @@ export function ProductCatalogFilter({
           <p className="text-sm text-muted-foreground">No fabricated assemblies matched your filter criteria.</p>
         </div>
       ) : (
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div
+          className={
+            filtered.length === 1
+              ? 'mt-8 grid max-w-md gap-6'
+              : filtered.length === 2
+                ? 'mt-8 grid gap-6 md:grid-cols-2'
+                : filtered.length === 3
+                  ? 'mt-8 grid gap-6 md:grid-cols-3'
+                  : 'mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4'
+          }
+        >
           {filtered.map((p) => (
             <ProductCard key={p.slug} product={p} />
           ))}

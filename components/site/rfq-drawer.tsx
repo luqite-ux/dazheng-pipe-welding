@@ -15,7 +15,7 @@ export function RfqDrawer() {
           <SheetTitle className="text-primary">RFQ Basket</SheetTitle>
           <SheetDescription>Selected specifications are carried into your quotation request.</SheetDescription>
         </SheetHeader>
-        <div className="flex-1 overflow-y-auto px-4">
+        <div className="flex-1 overflow-y-auto overscroll-contain px-4">
           {items.length === 0 ? (
             <p className="py-10 text-center text-sm text-muted-foreground">
               Your basket is empty. Add a product or a 3D lab specification to start.
