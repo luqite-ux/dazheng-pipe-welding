@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "guardVersion": "2",
+  "publicStatusPath": "/api/public/service-status/",
+  "defaults": {
+    "serviceExpiryDate": null,
+    "enforcementEnabled": false
+  },
+  "failOpenScenarios": [
+    "query_failed",
+    "timeout",
+    "missing_expiry",
+    "enforcement_disabled",
+    "guard_version_unregistered"
+  ],
+  "excludedPaths": [
+    "/admin",
+    "/admin/login",
+    "/admin/logout",
+    "/api",
+    "/_next",
+    "/favicon.ico",
+    "static-assets"
+  ],
+  "guardFiles": [
+    "lib/service-status.ts"
+  ],
+  "integrationFiles": [
+    "middleware.ts"
+  ],
+  "dependencyFiles": [
+    "lib/admin-session.ts",
+    "lib/seo/host-guard.ts",
+    "lib/site-content/preview-protection.ts"
+  ],
+  "expiredPageFiles": [
+    "app/service-expired/page.tsx",
+    "components/service-expired-page.tsx"
+  ],
+  "publicRoutes": [
+    "/",
+    "/products",
+    "/cases",
+    "/factory",
+    "/quality",
+    "/about",
+    "/news",
+    "/contact"
+  ]
+}

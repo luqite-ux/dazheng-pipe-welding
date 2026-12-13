@@ -1,0 +1,10 @@
+{
+  "domain": "dazheng-pipe-welding.vercel.app",
+  "adapterVersion": "1",
+  "capabilities": ["preview", "product_seo", "article_order"],
+  "modules": [
+    "home.navigation",
+    "home.hero",
+    "home.overview"
+  ]
+}

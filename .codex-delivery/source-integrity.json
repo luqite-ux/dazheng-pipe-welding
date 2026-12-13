@@ -1,0 +1,12 @@
+{
+  "originalV0Output": "INCOMPLETE: v0 chat iaxaUAuFtKh version b_O5UL08KXssi delivered app/layout.tsx, app/globals.css, lib/data.ts, lib/rfq.tsx, components/site/{header,footer,product-card,rfq-drawer,search-dialog,section-heading} and all 15 public/images/* assets, leaving app/page.tsx as SyntheticV0PageForDeployment without full routes or PipeWeldingThreeStudio; repaired locally across all 11 routes, PipeWeldingThreeStudio Three.js stage + CAD fallback, favicon/logo assets, and strict security-patched Next.js 16.5.1.",
+  "sourceIntegrityResult": "PASS_WITH_LOCAL_REPAIR",
+  "sourceAttachmentsResult": "PASS",
+  "localProductionBuild": "PASS: next build v16.5.1 succeeded across all 19 generated routes",
+  "typescript": "PASS: tsc --noEmit and Next.js strict TypeScript build validation exited 0",
+  "attachmentHashesMatch": true,
+  "archivePath": "D:\\Cursor\\Grand\\dulizhan\\dazheng-pipe-welding\\.codex-delivery\\v0-source-b_O5UL08KXssi.zip",
+  "archiveSha256": "575c662063b7019f856d363dd3a9d4771d746a5bdcd0bddc3d35a241616463a6",
+  "nextjsPatchedVersion": "16.5.1",
+  "verifiedAt": "2026-12-13T03:28:10.000Z"
+}

@@ -1,0 +1,20 @@
+{
+  "context": {
+    "projectId": "project-fed8b325-3662-4ba0-a319-57d3e097456b",
+    "runId": "run-34001796-73d0-44e8-9c59-309c7d74647f",
+    "purpose": "build"
+  },
+  "localRequestId": "failed-bce7ead0-112f-41a3-8ba7-32ea85e1618a",
+  "request": {
+    "match": "fuzzy",
+    "sort": "relevance",
+    "limit": "5",
+    "query": "tube fittings pipe welding",
+    "industry": "Industrial Manufacturing"
+  },
+  "at": "2026-12-13T02:53:30.140Z",
+  "status": 0,
+  "response": {
+    "error": "NETWORK_UNAVAILABLE"
+  }
+}

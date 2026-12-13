@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "customer": "常熟市大正机电设备有限公司",
+  "slides": [
+    {
+      "banner_id": "banner-1",
+      "source_image": "E:\\E暂存\\1682-常熟大正机电设备有限公司\\banner\\1.jpg",
+      "desktop": {
+        "copy_side": "left",
+        "subject_side": "right",
+        "has_reserved_copy_area": true,
+        "text_color": "#0b1f33",
+        "scrim": "none (native white fade on left 0..0.44)"
+      },
+      "mobile_390": {
+        "layout": "image-top-card-below",
+        "copy_side": "bottom",
+        "subject_side": "top",
+        "text_color": "#0b1f33",
+        "scrim": "none"
+      }
+    },
+    {
+      "banner_id": "banner-2",
+      "source_image": "E:\\E暂存\\1682-常熟大正机电设备有限公司\\banner\\2.jpg",
+      "desktop": {
+        "copy_side": "right",
+        "subject_side": "left",
+        "has_reserved_copy_area": true,
+        "text_color": "#ffffff",
+        "scrim": "none (native deep navy engineering grid on right 0.56..1.0)"
+      },
+      "mobile_390": {
+        "layout": "image-top-card-below",
+        "copy_side": "bottom",
+        "subject_side": "top",
+        "text_color": "#0b1f33",
+        "scrim": "none"
+      }
+    },
+    {
+      "banner_id": "banner-3",
+      "source_image": "E:\\E暂存\\1682-常熟大正机电设备有限公司\\banner\\3.jpg",
+      "desktop": {
+        "copy_side": "left",
+        "subject_side": "right",
+        "has_reserved_copy_area": true,
+        "text_color": "#0b1f33",
+        "scrim": "none (native diagonal white canvas on left 0..0.42)"
+      },
+      "mobile_390": {
+        "layout": "image-top-card-below",
+        "copy_side": "bottom",
+        "subject_side": "top",
+        "text_color": "#0b1f33",
+        "scrim": "none"
+      }
+    }
+  ]
+}

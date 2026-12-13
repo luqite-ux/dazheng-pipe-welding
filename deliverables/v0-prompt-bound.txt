@@ -1,0 +1,61 @@
+Build a production-grade B2B industrial manufacturing storefront Next.js 16 App Router website for **Changshu Dazheng Electromechanical Equipment Co., Ltd** (brand header wordmark: **DAZHENGJIDIAN**), strictly highlighting **Pipe Fitting Welding (Custom Prefabricated Piping Spools, Multi-Branch Header Manifolds, Valve Groups, Class D Stationary Pressure Vessels & Modular Process Skids)**.
+
+### 1. Design Direction & Mandatory Constraints
+- **Visual Style Reference**: Channel the luminous pure-white editorial precision, generous spatial rhythm, hairline dividers, pill CTAs, and clean geometric sans-serif typography of **https://antigravity.google/** combined with fluid-system taxonomy clarity from VOSS / STAUFF / CEJN.
+- **STRICT NO-DARK / PURE WHITE SURFACE RULE**: Every page section, body background, card surface, and interactive stage MUST use pure **`#ffffff`** background (`#FFFFFF`) with sharp `1px solid #e2e8f0` hairline borders. **NO black/dark mode hero or page canvas anywhere**! Use dark navy `#0C236B` strictly for primary brand CTA pills, typography accents (`#0284C7` highlight), the right native navy region of Hero Banner 2, and the `<footer>`. Zero tinted light-blue/slate card washes (`#f8fafc`/`#f1f5f9`).
+- **Strictly English Public Storefront (`en`)**: ZERO Chinese characters anywhere in UI copy, labels, headings, badges, or metadata (`EN-STOREFRONT-ZERO-CJK`).
+- **NO WARRANTY / GUARANTEE PROMISES**: Never include `warranty`, `warranties`, `guarantee`, `guaranteed`, or quality-period promises in any section, FAQ, or footer.
+- **No Unverified Demo News or Fake Partner Logos**: `/news` starts empty (backend-driven UI placeholder when 0 published articles); Cooperative Partners show clean typographic architectural cards for the 6 named partner enterprises without invented partner SVGs.
+
+### 2. Core Pages & Bespoke Three.js 3D Interactive Pipe Welding Experience
+Implement full navigable routes: `/`, `/products`, `/products/[slug]`, `/cases`, `/factory`, `/quality`, `/about`, `/news`, `/news/[slug]`, `/contact`, `/thank-you`.
+
+1. **Header Navigation (`<= 1` row desktop, responsive drawer mobile)**:
+   - Clickable **DAZHENGJIDIAN** Logo image linking to `/`, explicit **"Home"** nav link, **"Products"** hover/click Mega-Menu (with the 3 real categories & contained product photos), **"Cases"**, **"Manufacturing"**, **"Quality & Certs"**, **"About"**, **"Contact"**, compact Search trigger & Quote List Drawer (`RFQ Basket`).
+
+2. **Home Section 1 — Adaptive 3-Slide Hero Carousel + Quick Spec Finder (`<= 800px` desktop)**:
+   - Use the **3 attached authentic customer banners** cleanly respecting each photo's native copy safe zone with ZERO obscuring full-image dark scrims:
+     - Slide 1 (`banner-1`): Left pure white canvas -> Dark `#0b1f33` typography LEFT (`Precision Pipe Fitting Welding & Prefabricated Piping Spools`), factory campus visible unobstructed on RIGHT.
+     - Slide 2 (`banner-2`): Engineer & stainless header manifold cleanly unobstructed on LEFT -> Deep navy right zone -> White `#ffffff` typography RIGHT (`TD-G6024 Tube Laser Coping & GTH3030 Seam Welding`).
+     - Slide 3 (`banner-3`): White diagonal negative space LEFT -> Dark `#0b1f33` typography LEFT (`Class D Pressure Vessels, Exchangers & Modular Process Skids`), equipment cleanly visible on RIGHT.
+   - Mobile (`390px`): Render crisp full image above (`16:9` / `12:5`) + clean white copy card directly below image so zero hardware or text overlaps!
+
+3. **Home Section 2 — Interactive Three.js Pipe Fitting Welding 3D Engineering Lab (`<PipeWeldingThreeStudio />`)**:
+   - **MANDATORY**: Build a real interactive **`three`** WebGL canvas (`<= 580px` canvas height, total section `<= 760px` single-viewport fit!) set on a luminous pure **`#ffffff` studio stage** with subtle `#cbd5e1` orthogonal floor engineering grid (NO black canvas!):
+   - Procedural 3D metallic models (with brushed stainless steel / deoxidized copper PBR materials, orbit/drag rotation, zoom & auto-orbit pause):
+     1) **Multi-Branch Header Manifold (`DZ-HM-500`)**: cylindrical main header pipe + 5 flanged branch saddles + orbital seam collars
+     2) **TIG Saddle Branch Weld Joint (`DZ-SW-220`)**: cross-section pipe Tee intersection highlighting beveled seam geometry
+     3) **Shell-and-Tube Heat Exchanger (`DZ-HE-800`)**: cylindrical vessel shell + bolted girth flanges + 4 flanged process nozzles + saddle cradles
+     4) **Skid Process Piping Loop (`Panjin Case`)**: vertical twin tanks interconnected by overhead flanged stainless piping bends
+   - Interactive controls beside/above stage: Assembly tabs, **Seam Weld Inspection** toggle (illuminates glowing cobalt `#0284C7` seam lines + shows TIG/Laser bead notes), **Alloy Material** selector (`SUS 304/316L`, `Deoxidized Copper`, `Carbon Steel`), real workshop equipment readout (`TD-G6024`, `GTH3030`, `YB-DC-80W`, `GMMA-60S`, `4DSB-10`), and `"Add Spec to Quote"` CTA.
+   - Automatic `prefers-reduced-motion` / WebGL-unavailable **Orthographic SVG CAD Fallback** preserving identical assembly tabs and parameter table!
+
+4. **Home Section 3 — Categorized Welded Products (`8` Canonical SKUs across `3` Categories)**:
+   - Categories: **Pipe Fitting & Header Manifold Welding** (4 SKUs: `DZ-HM-500`, `DZ-SW-220`, `DZ-PS-300`, `DZ-FL-450`), **Pressure Vessels & Heat Exchangers** (2 SKUs: `DZ-HE-800`, `DZ-VS-600`), **Custom Tube Manifolds, Ducts & Filters** (2 SKUs: `DZ-CT-180`, `DZ-FB-150`).
+   - Use **all attached authentic product images** in clean `object-contain` frames (`#ffffff` card background, equal-height grid cards, crisp parameter badges & `"Add to RFQ"` / `"View Specs"` actions). Parametric specification `<table>` and equipment parameters on `/products/[slug]`.
+
+5. **Home Section 4 & 5 — Manufacturing KPIs (`CountUp` on real intersection) & Sticky 4-Bay Pipe Welding Showcase**:
+   - CountUp KPIs: **`2017`** Founded, **`3,200 m²`** Standard Plant, **`30`** Team (`8` Engineers / `12` Welders), **`20–50 t/mo`** Fabrication Capacity.
+   - Sticky split workshop progression (`Pipe Coping & Laser Cutting` -> `Plate Rolling & Edge Beveling` -> `Automated Seam, Robotic & TIG Welding` -> `4DSB-10 Hydrotest & Inspection`).
+
+6. **Home Section 6 — Engineering Project Cases (`/cases` Preview)**:
+   - Feature **all 4 documented projects separately**: `Panjin Process Recovery System Piping Skid`, `Huike Clean-Room Purge Chamber & Manifold Assembly`, `Changshu Chemical Park Reactor Vessels & Nozzles`, `Huike Industrial Air Duct & Welded Transition Manifold`.
+
+7. **Home Section 7 — Cooperative Industrial Partners Showcase**:
+   - Display **all 6 real partner enterprises cleanly** in a 3x2 pure-white architectural card grid (with delivered fabrication scope, ZERO fake logos):
+     1) **Suzhou Haolong Environmental Engineering Co., Ltd.** — Solvent Recovery Systems, Scrubbers & Condensers
+     2) **Wuxi Chuanhe Automation Equipment Co., Ltd.** — Insertion Pulse Dust Collector Systems
+     3) **Wuxi Kefeng Automation Equipment Co., Ltd.** — SUS 304 Industrial Belt Conveyors
+     4) **Suzhou Huike Electromechanical Equipment Co., Ltd.** — Air Duct Welding & Purge Chamber Assemblies
+     5) **Eternal Synthetic Resins (Changshu) Co., Ltd.** — DCS Relocation I&E, Warehouse & HVAC/Power Piping Works
+     6) **ADEKA Foods (Changshu) Co., Ltd.** — Sanitary & Process Piping Installation Works
+
+8. **Home Section 8 — Standalone Quality Certificates & Licenses (`/quality` & Home Strip)**:
+   - Pull out **every single certificate onto its own individual vertical card** with click-to-enlarge preview + authentic details (never merged into a single collage):
+     1) **ISO 9001:2015 Quality Management System (English)** — Cert No. `33224Q30269R0S` (`27-Jun-2024` to `26-Jun-2027`)
+     2) **ISO 9001:2015 Quality Management System (Chinese)** — Cert No. `33224Q30269R0S`
+     3) **Special Equipment Production License — PRC** — Pressure Vessel Manufacturing (Class D Stationary Medium/Low Pressure)
+     4) **Enterprise Business Registration License** — USCC `91320581MA1NUXQ17P`
+
+9. **Home Section 9 — Grouped B2B Procurement FAQ (`16` verified Q&As, NO warranty terms) + Drawing RFQ Split + Footer**:
+   - Single-open grouped accordion + clean `/contact` RFQ section with **`+86 133-0157-0910`**, **`Building 5, No. 3 Wangwan North Road, Bixi Street, Changshu, Suzhou City, Jiangsu Province, China`**, **`13301570910@163.com`**, and a visual placeholder box for the **4-digit image verification CAPTCHA** (`<input>` + captcha box) in inquiry forms! Dark slate footer with clickable Logo link to `/` and copyright `© {Year} Changshu Dazheng Electromechanical Equipment Co., Ltd`.

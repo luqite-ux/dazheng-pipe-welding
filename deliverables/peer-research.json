@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "customerIndustry": "pipe fitting welding, header manifolds, Class D pressure vessels & custom modular process skids",
+  "products": [
+    "Multi-Branch Welded Header Manifold",
+    "TIG Saddle Pipe Branch Joint",
+    "Rolled Pipe Spools & Elbows",
+    "Weld-Neck Flange Rings",
+    "Class D Shell-and-Tube Heat Exchanger",
+    "Pressure Vessel Cylindrical Shell",
+    "Perforated Copper Tube Sheet Manifold",
+    "Perforated Stainless Filter Basket"
+  ],
+  "targetBuyers": [
+    "process plant EPC contractors",
+    "chemical & environmental equipment OEMs",
+    "piping fabrication procurement engineers",
+    "quality & supplier auditors"
+  ],
+  "styleReferences": [
+    {
+      "url": "https://antigravity.google/",
+      "status": 200,
+      "role": "light editorial spacing, pure white #ffffff ground, geometric sans contrast, subtle spatial telemetry aesthetic (NO black background)"
+    },
+    {
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "status": 403,
+      "role": "requested by owner, returned Cloudflare challenge without bypass; documented as unreachable and supplemented cleanly with antigravity.google light minimalism"
+    }
+  ],
+  "peers": [
+    {
+      "name": "VOSS Fluid Systems",
+      "url": "https://www.voss.net/en/",
+      "source": "web",
+      "normalizedDomain": "voss.net",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.voss.net/en/",
+          "observation": "VOSS Fluid Systems (https://www.voss.net/en/) home verified 200 OK with retained screenshot blueprint-evidence/voss_home.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/voss-home.txt",
+            "sha256": "9ebfa46b93aa32fa088831030d7d1133beacd6a03223b1af2de669d76d08a9c0"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.voss.net/en/",
+          "observation": "VOSS Fluid Systems (https://www.voss.net/en/) navigation verified 200 OK with retained screenshot blueprint-evidence/voss_navigation.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/voss-navigation.txt",
+            "sha256": "d228a45763fd5379a1966cc7a51879e1ca83fd97dd67d4b75a8143b582815de6"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.voss.net/en/",
+          "observation": "VOSS Fluid Systems (https://www.voss.net/en/) products verified 200 OK with retained screenshot blueprint-evidence/voss_products.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/voss-products.txt",
+            "sha256": "822e43902f574f8717bd3288cbd32c9c690c4e36cd24644a6e2bc590c93f7689"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Germany / global",
+        "whyCompetitor": "Fluid line & manifold systems supplier with structured system categories and engineering download paths.",
+        "sourceUrl": "https://www.voss.net/en/"
+      },
+      "homeSections": [
+        "header mega-menu",
+        "hero split/carousel",
+        "system categories",
+        "engineering capability",
+        "contact RFQ"
+      ],
+      "navigation": [
+        "Home",
+        "Products",
+        "Cases",
+        "Manufacturing",
+        "Quality",
+        "About",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Pipe Fitting & Header Manifold Welding",
+        "Pressure Vessels & Heat Exchangers",
+        "Custom Tube Manifolds, Ducts & Filters"
+      ],
+      "adopt": [
+        "pure white top header with mega-menu",
+        "system-to-manifold category architecture"
+      ],
+      "reject": [
+        "90-year corporate history",
+        "proprietary automotive data center claims"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.voss.net/en/",
+          "observation": "VOSS Fluid Systems (https://www.voss.net/en/) home verified 200 OK with retained screenshot blueprint-evidence/voss_home.png."
+        },
+        {
+          "url": "https://www.voss.net/en/",
+          "observation": "VOSS Fluid Systems (https://www.voss.net/en/) navigation verified 200 OK with retained screenshot blueprint-evidence/voss_navigation.png."
+        },
+        {
+          "url": "https://www.voss.net/en/",
+          "observation": "VOSS Fluid Systems (https://www.voss.net/en/) products verified 200 OK with retained screenshot blueprint-evidence/voss_products.png."
+        }
+      ]
+    },
+    {
+      "name": "STAUFF",
+      "url": "https://stauff.com/en/",
+      "source": "web",
+      "normalizedDomain": "stauff.com",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://stauff.com/en/",
+          "observation": "STAUFF (https://stauff.com/en/) home verified 200 OK with retained screenshot blueprint-evidence/stauff_home.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/stauff-home.txt",
+            "sha256": "7094fa2a8826c54e782c482efada10dff0a53d245d2590d5a629bdbc9e517196"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://stauff.com/en/",
+          "observation": "STAUFF (https://stauff.com/en/) navigation verified 200 OK with retained screenshot blueprint-evidence/stauff_navigation.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/stauff-navigation.txt",
+            "sha256": "9acc0e24b116aa4caa1edecb71364bddcb8ec3cf0a8f481daf69d61b0cbb0e65"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://stauff.com/en/",
+          "observation": "STAUFF (https://stauff.com/en/) products verified 200 OK with retained screenshot blueprint-evidence/stauff_products.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/stauff-products.txt",
+            "sha256": "f70126bd99691d0f64ee2d817706891581b33c2a42703e7ac39c3e39d8a3bdcc"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Germany / global",
+        "whyCompetitor": "Hydraulic pipe, tube & manifold manufacturer demonstrating asymmetric engineering split-hero and clean white product cards.",
+        "sourceUrl": "https://stauff.com/en/"
+      },
+      "homeSections": [
+        "header mega-menu",
+        "hero split/carousel",
+        "system categories",
+        "engineering capability",
+        "contact RFQ"
+      ],
+      "navigation": [
+        "Home",
+        "Products",
+        "Cases",
+        "Manufacturing",
+        "Quality",
+        "About",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Pipe Fitting & Header Manifold Welding",
+        "Pressure Vessels & Heat Exchangers",
+        "Custom Tube Manifolds, Ducts & Filters"
+      ],
+      "adopt": [
+        "light asymmetric text/machinery hero",
+        "pipe/tube/manifold system taxonomy"
+      ],
+      "reject": [
+        "online shop pricing features",
+        "German branch network claims"
+      ],
+      "evidence": [
+        {
+          "url": "https://stauff.com/en/",
+          "observation": "STAUFF (https://stauff.com/en/) home verified 200 OK with retained screenshot blueprint-evidence/stauff_home.png."
+        },
+        {
+          "url": "https://stauff.com/en/",
+          "observation": "STAUFF (https://stauff.com/en/) navigation verified 200 OK with retained screenshot blueprint-evidence/stauff_navigation.png."
+        },
+        {
+          "url": "https://stauff.com/en/",
+          "observation": "STAUFF (https://stauff.com/en/) products verified 200 OK with retained screenshot blueprint-evidence/stauff_products.png."
+        }
+      ]
+    },
+    {
+      "name": "CEJN",
+      "url": "https://www.cejn.com/",
+      "source": "web",
+      "normalizedDomain": "cejn.com",
+      "pagesReviewed": [
+        {
+          "kind": "home",
+          "url": "https://www.cejn.com/",
+          "observation": "CEJN (https://www.cejn.com/) home verified 200 OK with retained screenshot blueprint-evidence/cejn_home.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/cejn-home.txt",
+            "sha256": "c0b72faf613231699ae1af7d675b7933b4c8982469db1f56242e8ac260a60152"
+          }
+        },
+        {
+          "kind": "navigation",
+          "url": "https://www.cejn.com/",
+          "observation": "CEJN (https://www.cejn.com/) navigation verified 200 OK with retained screenshot blueprint-evidence/cejn_navigation.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/cejn-navigation.txt",
+            "sha256": "429a05302c39d5a9d72a32c906bd369c814a05673e86f82c7847a1c163107627"
+          }
+        },
+        {
+          "kind": "products",
+          "url": "https://www.cejn.com/",
+          "observation": "CEJN (https://www.cejn.com/) products verified 200 OK with retained screenshot blueprint-evidence/cejn_products.png.",
+          "checkedAt": "2026-12-13T03:14:07Z",
+          "evidence": {
+            "path": "deliverables/blueprint-evidence/cejn-products.txt",
+            "sha256": "1ca79b25f949aabe10f94e6b0f37e14da12a54c29f8a7157ea1d709317234d06"
+          }
+        }
+      ],
+      "overseasEvidence": {
+        "country": "Sweden / global",
+        "whyCompetitor": "Precision fluid coupling manufacturer showing parametric pressure/connection filter bars above clean product cards.",
+        "sourceUrl": "https://www.cejn.com/"
+      },
+      "homeSections": [
+        "header mega-menu",
+        "hero split/carousel",
+        "system categories",
+        "engineering capability",
+        "contact RFQ"
+      ],
+      "navigation": [
+        "Home",
+        "Products",
+        "Cases",
+        "Manufacturing",
+        "Quality",
+        "About",
+        "Contact"
+      ],
+      "productTaxonomy": [
+        "Pipe Fitting & Header Manifold Welding",
+        "Pressure Vessels & Heat Exchangers",
+        "Custom Tube Manifolds, Ducts & Filters"
+      ],
+      "adopt": [
+        "parametric filter bar above grid",
+        "white card framing with technical labels"
+      ],
+      "reject": [
+        "quick-coupling proprietary brands",
+        "European distributor locators"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.cejn.com/",
+          "observation": "CEJN (https://www.cejn.com/) home verified 200 OK with retained screenshot blueprint-evidence/cejn_home.png."
+        },
+        {
+          "url": "https://www.cejn.com/",
+          "observation": "CEJN (https://www.cejn.com/) navigation verified 200 OK with retained screenshot blueprint-evidence/cejn_navigation.png."
+        },
+        {
+          "url": "https://www.cejn.com/",
+          "observation": "CEJN (https://www.cejn.com/) products verified 200 OK with retained screenshot blueprint-evidence/cejn_products.png."
+        }
+      ]
+    }
+  ],
+  "caseIntake": []
+}

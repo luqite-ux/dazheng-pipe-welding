@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "queries": [
+    {
+      "query": "menu",
+      "at": "2026-12-13T02:53:16.860Z",
+      "catalogHash": "2d190f64d6275820fc8fb818f19c0f360155d8f4545790b900628e67c200afdd",
+      "ids": [
+        "original-menu-motion"
+      ]
+    }
+  ],
+  "decision": "undecided",
+  "items": []
+}

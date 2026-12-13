@@ -1,0 +1,88 @@
+'use client'
+
+import { useMemo, useState } from 'react'
+import { Search } from 'lucide-react'
+import { Input } from '@/components/ui/input'
+import type { StoreCategory, StoreProduct } from '@/lib/catalog'
+import { ProductCard } from './product-card'
+
+export function ProductCatalogFilter({
+  categories,
+  products,
+}: {
+  categories: StoreCategory[]
+  products: StoreProduct[]
+}) {
+  const [selectedCat, setSelectedCat] = useState<'all' | string>('all')
+  const [query, setQuery] = useState('')
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    return products.filter((p) => {
+      if (selectedCat !== 'all' && p.categorySlug !== selectedCat) return false
+      if (!q) return true
+      return [p.sku, p.name, p.summary, ...p.materials, ...p.equipment].join(' ').toLowerCase().includes(q)
+    })
+  }, [selectedCat, query, products])
+
+  return (
+    <div>
+      <div className="flex flex-col justify-between gap-4 border-b border-border pb-6 md:flex-row md:items-center">
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Filter product category">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={selectedCat === 'all'}
+            onClick={() => setSelectedCat('all')}
+            className={`rounded-full border px-4 py-2 text-xs font-medium ${
+              selectedCat === 'all'
+                ? 'border-primary bg-primary text-primary-foreground'
+                : 'border-border bg-background text-foreground hover:border-primary'
+            }`}
+          >
+            All Categories ({products.length})
+          </button>
+          {categories.map((c) => (
+            <button
+              key={c.slug}
+              type="button"
+              role="tab"
+              aria-selected={selectedCat === c.slug}
+              onClick={() => setSelectedCat(c.slug)}
+              className={`rounded-full border px-4 py-2 text-xs font-medium ${
+                selectedCat === c.slug
+                  ? 'border-primary bg-primary text-primary-foreground'
+                  : 'border-border bg-background text-foreground hover:border-primary'
+              }`}
+            >
+              {c.name}
+            </button>
+          ))}
+        </div>
+
+        <div className="relative w-full md:w-72">
+          <Search className="pointer-events-none absolute left-3.5 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+          <Input
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Filter SKU, alloy or machine..."
+            aria-label="Filter product catalog"
+            className="rounded-full bg-background pl-9"
+          />
+        </div>
+      </div>
+
+      {filtered.length === 0 ? (
+        <div className="mt-10 rounded-2xl border border-border bg-background p-10 text-center">
+          <p className="text-sm text-muted-foreground">No fabricated assemblies matched your filter criteria.</p>
+        </div>
+      ) : (
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {filtered.map((p) => (
+            <ProductCard key={p.slug} product={p} />
+          ))}
+        </div>
+      )}
+    </div>
+  )
+}

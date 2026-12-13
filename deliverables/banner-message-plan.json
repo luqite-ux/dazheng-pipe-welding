@@ -1,0 +1,41 @@
+[
+  {
+    "banner_id": "banner-1",
+    "message_role": "pipe_welding_core_offer",
+    "headline": "Precision Pipe Fitting Welding & Prefabricated Piping Spools",
+    "supporting_copy": "Changshu Dazheng fabricates multi-branch header manifolds, custom piping spools, valve groups, and welded structural skids from a 3,200 m2 workshop.",
+    "primary_cta_label": "Explore Pipe Welding",
+    "primary_cta_target": "/products",
+    "evidence_refs": [
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\常熟市大正机电设备有限公司简介2026-11月.docx",
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\企业资料&产品&FAQ问题收集表(11-29).xlsx",
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\banner\\1.jpg"
+    ]
+  },
+  {
+    "banner_id": "banner-2",
+    "message_role": "automated_seam_laser_process",
+    "headline": "TD-G6024 Tube Laser Coping & GTH3030 Seam Welding",
+    "supporting_copy": "In-house 3D pipe cutting, GMMA-60S weld beveling, YB-DC-80W robotics, and Riland TIG cells achieve 20-50 ton monthly output.",
+    "primary_cta_label": "View Welding Workshop",
+    "primary_cta_target": "/factory",
+    "evidence_refs": [
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\车间主要设备台账.xlsx",
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\01 大正公司企业简介产品介绍宣传.pptx",
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\banner\\2.jpg"
+    ]
+  },
+  {
+    "banner_id": "banner-3",
+    "message_role": "class_d_vessels_skid_compliance",
+    "headline": "Class D Pressure Vessels, Exchangers & Modular Process Skids",
+    "supporting_copy": "Stationary Class D pressure vessel manufacturing paired with ISO 9001:2015 certification and 4DSB-10 hydrostatic testing.",
+    "primary_cta_label": "Inspect Quality Certs",
+    "primary_cta_target": "/quality",
+    "evidence_refs": [
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\大正 ISO9001证书 英文版.pdf",
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\01 大正公司企业简介产品介绍宣传.pptx",
+      "E:\\E暂存\\1682-常熟大正机电设备有限公司\\banner\\3.jpg"
+    ]
+  }
+]

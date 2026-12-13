@@ -1,0 +1,56 @@
+{
+  "pages": {
+    "home": {
+      "order": ["navigation", "hero", "overview"],
+      "modules": {
+        "navigation": {
+          "hidden": false,
+          "values": {
+            "items": [
+              { "id": "nav-products", "label": { "en": "Products" }, "href": "/products" },
+              { "id": "nav-cases", "label": { "en": "Cases" }, "href": "/cases" },
+              { "id": "nav-factory", "label": { "en": "Factory" }, "href": "/factory" },
+              { "id": "nav-quality", "label": { "en": "Quality" }, "href": "/quality" },
+              { "id": "nav-about", "label": { "en": "About" }, "href": "/about" },
+              { "id": "nav-news", "label": { "en": "News" }, "href": "/news" },
+              { "id": "nav-contact", "label": { "en": "Contact" }, "href": "/contact" }
+            ]
+          },
+          "styles": {}
+        },
+        "hero": {
+          "hidden": false,
+          "values": {
+            "title": { "en": "Pipe Fitting Welding & Prefabricated Piping Spools" },
+            "subtitle": {
+              "en": "ISO 9001 and Class D licensed stainless steel and carbon steel pipe welding for water treatment, pharmaceutical, chemical and industrial skid systems."
+            },
+            "background_image": {
+              "assetId": "97ddb152-45c2-44b8-b767-1d6d0941b797",
+              "alt": { "en": "Precision Pipe Fitting Welding and Prefabricated Piping Spools" }
+            },
+            "background_image_2": {
+              "assetId": "3411ab10-924e-4bf7-baeb-a52f175ad5c9",
+              "alt": { "en": "TD-G6024 Tube Laser Coping and GTH3030 Seam Welding" }
+            },
+            "background_image_3": {
+              "assetId": "ea8a15f1-32c9-4915-a83c-02722bbccb7c",
+              "alt": { "en": "Class D Stationary Pressure Vessels, Exchangers and Modular Skids" }
+            }
+          },
+          "styles": {}
+        },
+        "overview": {
+          "hidden": false,
+          "values": {
+            "heading": { "en": "Pipe Fitting Welding & Custom Assemblies" },
+            "description": {
+              "en": "Every assembly is documented with live material parameters, fitting geometry, welding procedure notes, and full inspection records."
+            }
+          },
+          "styles": {}
+        }
+      }
+    }
+  }
+}

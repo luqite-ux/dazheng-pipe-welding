@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "fontFamilies": [
+    { "key": "site-sans", "label": "Figtree Sans (Body & Headings)" }
+  ],
+  "pages": [
+    {
+      "key": "home",
+      "path": "/",
+      "label": "Home Page",
+      "modules": [
+        {
+          "key": "navigation",
+          "type": "navigation",
+          "label": "Header Navigation",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "items",
+              "type": "repeat",
+              "label": "Navigation Links",
+              "required": true,
+              "maxItems": 10,
+              "fields": [
+                {
+                  "key": "label",
+                  "type": "text",
+                  "label": "Link Label",
+                  "localized": true,
+                  "required": true,
+                  "maxLength": 40,
+                  "typography": {
+                    "fontFamilies": ["site-sans"],
+                    "fontWeights": [400, 500, 600],
+                    "fontSize": { "min": 12, "max": 20 },
+                    "defaults": {
+                      "fontFamily": "site-sans",
+                      "fontWeight": 400,
+                      "fontSizeDesktop": 14,
+                      "fontSizeMobile": 14
+                    }
+                  }
+                },
+                {
+                  "key": "href",
+                  "type": "link",
+                  "label": "Link Path",
+                  "required": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hero",
+          "type": "hero",
+          "label": "Home Hero Banner",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "title",
+              "type": "text",
+              "label": "Primary Hero Headline",
+              "localized": true,
+              "required": true,
+              "maxLength": 140,
+              "typography": {
+                "fontFamilies": ["site-sans"],
+                "fontWeights": [600, 700],
+                "fontSize": { "min": 22, "max": 64 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 600,
+                  "fontSizeDesktop": 42,
+                  "fontSizeMobile": 24
+                }
+              }
+            },
+            {
+              "key": "subtitle",
+              "type": "textarea",
+              "label": "Primary Hero Subtitle",
+              "localized": true,
+              "required": true,
+              "maxLength": 320,
+              "typography": {
+                "fontFamilies": ["site-sans"],
+                "fontWeights": [400, 500],
+                "fontSize": { "min": 13, "max": 22 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 14
+                }
+              }
+            },
+            {
+              "key": "background_image",
+              "type": "image",
+              "label": "Slide 1 Pipe Spool Banner",
+              "required": true
+            },
+            {
+              "key": "background_image_2",
+              "type": "image",
+              "label": "Slide 2 Tube Laser Coping Banner",
+              "required": true
+            },
+            {
+              "key": "background_image_3",
+              "type": "image",
+              "label": "Slide 3 Pressure Vessel & Skid Banner",
+              "required": true
+            }
+          ]
+        },
+        {
+          "key": "overview",
+          "type": "section",
+          "label": "Core Portfolio Heading & Description",
+          "canHide": false,
+          "canReorder": false,
+          "fields": [
+            {
+              "key": "heading",
+              "type": "text",
+              "label": "Section Heading",
+              "localized": true,
+              "required": true,
+              "maxLength": 140,
+              "typography": {
+                "fontFamilies": ["site-sans"],
+                "fontWeights": [600, 700],
+                "fontSize": { "min": 24, "max": 52 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 600,
+                  "fontSizeDesktop": 36,
+                  "fontSizeMobile": 30
+                }
+              }
+            },
+            {
+              "key": "description",
+              "type": "textarea",
+              "label": "Portfolio Description",
+              "localized": true,
+              "required": true,
+              "maxLength": 360,
+              "typography": {
+                "fontFamilies": ["site-sans"],
+                "fontWeights": [400, 500],
+                "fontSize": { "min": 14, "max": 22 },
+                "defaults": {
+                  "fontFamily": "site-sans",
+                  "fontWeight": 400,
+                  "fontSizeDesktop": 16,
+                  "fontSizeMobile": 16
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
