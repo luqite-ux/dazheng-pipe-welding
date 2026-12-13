@@ -51,13 +51,15 @@ export async function POST(request: Request) {
 
   let captchaResult
   try {
-    const context = createSupabaseCaptchaContextFromEnv(process.env, fetch)
+    const { tenantId: captchaTenantId, siteScope, store } = createSupabaseCaptchaContextFromEnv(process.env, fetch)
     captchaResult = await verifyCaptchaSubmission({
       secret,
+      store,
+      tenantId: captchaTenantId,
+      siteScope,
       scope: captchaScope,
       token: captchaToken,
       answer: captchaAnswer,
-      ...context,
     })
   } catch {
     return NextResponse.json({ ok: false, error: 'Verification error. Please refresh the code and retry.' }, { status: 503 })
