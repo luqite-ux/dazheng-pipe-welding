@@ -25,13 +25,13 @@ export function CertGallery({ compact = false }: { compact?: boolean }) {
               className="group relative flex h-64 w-full items-center justify-center border-b border-border bg-background p-4 text-left"
             >
               {cert.compactThumb ? (
-                <div className="relative flex h-44 w-32 items-center justify-center overflow-hidden rounded-lg border border-border bg-background shadow-xs">
+                <div className="relative flex items-center justify-center">
                   <Image
                     src={cert.image}
                     alt={`${cert.title} ${cert.number}`}
                     width={160}
                     height={220}
-                    className="h-auto max-h-40 w-auto object-contain"
+                    className="h-auto max-h-48 w-auto object-contain"
                   />
                 </div>
               ) : (
@@ -84,7 +84,7 @@ export function CertGallery({ compact = false }: { compact?: boolean }) {
       </div>
 
       <Dialog open={selected !== null} onOpenChange={(o) => !o && setSelected(null)}>
-        <DialogContent className="max-h-[92vh] overflow-y-auto bg-background sm:max-w-3xl">
+        <DialogContent className="max-h-[92vh] overflow-y-auto overscroll-contain bg-background sm:max-w-3xl">
           {selected && (
             <>
               <DialogHeader>

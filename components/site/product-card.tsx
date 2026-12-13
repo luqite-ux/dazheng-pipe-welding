@@ -17,7 +17,7 @@ export function ProductCard({ product }: { product: StoreProduct }) {
           alt={`${product.name} ${product.sku}`}
           fill
           sizes="(min-width:1024px) 25vw, (min-width:640px) 50vw, 100vw"
-          className="object-contain p-3"
+          className="object-cover"
         />
       </Link>
       <div className="flex flex-1 flex-col p-5">

@@ -60,7 +60,7 @@ function MegaMenu({
                         className="group flex items-center gap-3 rounded-lg p-1 hover:border-primary"
                       >
                         <span className="relative size-12 shrink-0 overflow-hidden rounded-md border border-border bg-background">
-                          <Image src={p.image} alt={p.name} fill sizes="48px" className="object-contain p-0.5" />
+                          <Image src={p.image} alt={p.name} fill sizes="48px" className="object-cover" />
                         </span>
                         <span className="min-w-0">
                           <span className="block font-mono text-xs text-brand">{p.sku}</span>

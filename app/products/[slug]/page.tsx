@@ -87,7 +87,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                 fill
                 priority
                 sizes="(min-width:1024px) 40vw, 100vw"
-                className="object-contain p-4"
+                className="object-cover"
               />
             </div>
           </div>
