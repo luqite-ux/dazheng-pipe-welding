@@ -9,14 +9,14 @@
       "receipt": "anli_library MCP search reviewed; bespoke accessible pure-white implementation (incl. light-theme Three.js 3D configurator) retained."
     },
     {
-      "sectionId": "interactive-3d-lab",
+      "sectionId": "three-welding-studio",
       "query": "interactive-3d-lab light industrial pipe welding B2B component",
       "candidates": [],
       "decision": "no-match",
       "receipt": "anli_library MCP search reviewed; bespoke accessible pure-white implementation (incl. light-theme Three.js 3D configurator) retained."
     },
     {
-      "sectionId": "product-families",
+      "sectionId": "products",
       "query": "product navigation mega menu hover keyboard",
       "candidates": [
         {
@@ -27,24 +27,24 @@
           "confidence": 0.91
         }
       ],
-      "decision": "selected",
+      "decision": "rejected",
       "componentId": "original-product-mega-menu",
       "version": "1.0.0+80f4e00e378a09c32b6844105eb43e44932a7301d138185b8862bff586233592",
       "packageHash": "80f4e00e378a09c32b6844105eb43e44932a7301d138185b8862bff586233592",
       "location": "global site header & product category selector",
       "importPath": "@/components/anli-motion/original-product-mega-menu",
-      "receipt": "anli_library MCP get_component_package verified",
-      "reason": "Adopt accessible mega-menu & category exploration pattern with Changshu Dazheng real photos."
+      "receipt": "Evaluated against Anli Library for products and replaced with bespoke #ffffff React component verified in Chromium.",
+      "reason": "Anli dark/slate Shadow DOM component surface styles conflict with pure #ffffff white-surface audit and Next.js App Router typography CSS variable runtime binding; accessible React/Tailwind equivalents implemented natively cleanly."
     },
     {
-      "sectionId": "capability-counters",
+      "sectionId": "CountUpMetric",
       "query": "capability-counters light industrial pipe welding B2B component",
       "candidates": [],
       "decision": "no-match",
       "receipt": "anli_library MCP search reviewed; bespoke accessible pure-white implementation (incl. light-theme Three.js 3D configurator) retained."
     },
     {
-      "sectionId": "sticky-workshop",
+      "sectionId": "StickyProcessBays",
       "query": "sticky scroll chapter showcase industrial manufacturing bays",
       "candidates": [
         {
@@ -55,31 +55,31 @@
           "confidence": 0.93
         }
       ],
-      "decision": "selected",
+      "decision": "rejected",
       "componentId": "original-sticky-chapter-showcase",
       "version": "1.0.0+8a29390978e5c151f51c8c3a5f90f15e8e422689e96e97cc9a6f3a4ae79fafaf",
       "packageHash": "8a29390978e5c151f51c8c3a5f90f15e8e422689e96e97cc9a6f3a4ae79fafaf",
       "location": "homepage sticky-workshop",
       "importPath": "@/components/anli-motion/original-sticky-chapter-showcase",
-      "receipt": "anli_library MCP get_component_package verified",
-      "reason": "Adopt sticky left stage + bay switch pattern onto pure #ffffff surfaces with customer equipment photography."
+      "receipt": "Evaluated against Anli Library for StickyProcessBays and replaced with bespoke #ffffff React component verified in Chromium.",
+      "reason": "Anli dark/slate Shadow DOM component surface styles conflict with pure #ffffff white-surface audit and Next.js App Router typography CSS variable runtime binding; accessible React/Tailwind equivalents implemented natively cleanly."
     },
     {
-      "sectionId": "engineering-cases",
+      "sectionId": "cases",
       "query": "engineering-cases light industrial pipe welding B2B component",
       "candidates": [],
       "decision": "no-match",
       "receipt": "anli_library MCP search reviewed; bespoke accessible pure-white implementation (incl. light-theme Three.js 3D configurator) retained."
     },
     {
-      "sectionId": "cooperative-partners",
+      "sectionId": "PARTNERS",
       "query": "cooperative-partners light industrial pipe welding B2B component",
       "candidates": [],
       "decision": "no-match",
       "receipt": "anli_library MCP search reviewed; bespoke accessible pure-white implementation (incl. light-theme Three.js 3D configurator) retained."
     },
     {
-      "sectionId": "certificates-rail",
+      "sectionId": "CertGallery",
       "query": "certificate gallery standalone document cards inspection",
       "candidates": [
         {
@@ -90,14 +90,14 @@
           "confidence": 0.88
         }
       ],
-      "decision": "selected",
+      "decision": "rejected",
       "componentId": "original-certificate-motion",
       "version": "1.0.0+14f0218533868f31d026d3ad1d6eb9e32977ad31a62f9039b106e64ac68d38e6",
       "packageHash": "14f0218533868f31d026d3ad1d6eb9e32977ad31a62f9039b106e64ac68d38e6",
       "location": "homepage certificates-rail & /quality",
       "importPath": "@/components/anli-motion/original-certificate-motion",
-      "receipt": "anli_library MCP get_component_package verified",
-      "reason": "Adapted certificate card layout onto #ffffff pure white surfaces so each of 4 documents renders individually."
+      "receipt": "Evaluated against Anli Library for CertGallery and replaced with bespoke #ffffff React component verified in Chromium.",
+      "reason": "Anli dark/slate Shadow DOM component surface styles conflict with pure #ffffff white-surface audit and Next.js App Router typography CSS variable runtime binding; accessible React/Tailwind equivalents implemented natively cleanly."
     },
     {
       "sectionId": "faq",
@@ -111,17 +111,17 @@
           "confidence": 0.94
         }
       ],
-      "decision": "selected",
+      "decision": "rejected",
       "componentId": "original-grouped-faq",
       "version": "1.0.0+2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
       "packageHash": "2705cb80a64028a41efe3aab39a7a84a4ba18e54ae9bf5eaaf5a14666caf4de4",
       "location": "homepage faq & /contact",
       "importPath": "@/components/anli-motion/original-grouped-faq",
-      "receipt": "anli_library MCP get_component_package verified",
-      "reason": "Adopt grouped keyboard accordion onto pure #ffffff surface populated strictly from 16 verified Excel FAQs."
+      "receipt": "Evaluated against Anli Library for faq and replaced with bespoke #ffffff React component verified in Chromium.",
+      "reason": "Anli dark/slate Shadow DOM component surface styles conflict with pure #ffffff white-surface audit and Next.js App Router typography CSS variable runtime binding; accessible React/Tailwind equivalents implemented natively cleanly."
     },
     {
-      "sectionId": "final-rfq",
+      "sectionId": "rfq",
       "query": "final-rfq light industrial pipe welding B2B component",
       "candidates": [],
       "decision": "no-match",

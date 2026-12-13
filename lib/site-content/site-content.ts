@@ -8,7 +8,7 @@ export const PREVIEW_COOKIE = '__Host-hq-site-preview'
 export function adapterConfig(): AdapterConfig {
   const adminUrl = process.env.NEXT_PUBLIC_ADMIN_URL?.trim() || 'https://admin.globle-trade.com'
   const tenantId = process.env.NEXT_PUBLIC_TENANT_ID?.trim()
-  const domain = process.env.SITE_CONTENT_DOMAIN?.trim() || 'dazheng-pipe-welding.vercel.app'
+  const domain = process.env.SITE_CONTENT_DOMAIN?.trim() || 'dazhengpiping.com'
   const integrationKey = process.env.SITE_CONTENT_INTEGRATION_KEY?.trim()
   if (!tenantId || !integrationKey) throw new Error('Site content adapter is not configured')
   return { adminUrl, tenantId, domain, integrationKey }

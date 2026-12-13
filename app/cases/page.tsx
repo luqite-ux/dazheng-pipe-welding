@@ -3,18 +3,27 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, Building2, CheckCircle2, MapPin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
+import { resolveCanonicalFormalHost } from '@/lib/seo/host-guard'
 import { CASES, PARTNERS } from '@/lib/site-data-views'
 import { PageHero, SectionHeading } from '@/components/site/section-heading'
 
 export const metadata: Metadata = {
   title: 'Engineering Cases & Cooperative Partners',
   description:
-    'Delivered piping skid, clean-room purge chamber, reactor vessel and air duct projects plus 6 long-term cooperative industrial equipment partners.',
+    'Delivered piping skid, clean-room purge chamber, reactor vessel and air duct projects plus 6 cooperative industrial equipment partners.',
+  alternates: { canonical: '/cases' },
 }
 
 export default function CasesPage() {
+  const origin = `https://${resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null) || 'dazhengpiping.com'}`
+  const bcSchema = buildBreadcrumbSchema([
+    { name: 'Home', url: `${origin}/` },
+    { name: 'Cases', url: `${origin}/cases` },
+  ])
   return (
     <div className="bg-background text-foreground">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(bcSchema) }} />
       <PageHero
         eyebrow="Field & Plant Installations"
         title="Verified Engineering Project Cases & Cooperative Partners"

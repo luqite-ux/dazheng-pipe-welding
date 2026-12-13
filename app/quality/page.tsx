@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight, CheckCircle2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
+import { resolveCanonicalFormalHost } from '@/lib/seo/host-guard'
 import { PageHero, SectionHeading } from '@/components/site/section-heading'
 import { CertGallery } from '@/components/site/cert-gallery'
 
@@ -9,11 +11,18 @@ export const metadata: Metadata = {
   title: 'Quality Control & Individual Certifications',
   description:
     'Inspect every Changshu Dazheng qualification individually: ISO 9001:2015 EN/CN certificates, Class D License TS2232D94-2024 and USCC License.',
+  alternates: { canonical: '/quality' },
 }
 
 export default function QualityPage() {
+  const origin = `https://${resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null) || 'dazhengpiping.com'}`
+  const bcSchema = buildBreadcrumbSchema([
+    { name: 'Home', url: `${origin}/` },
+    { name: 'Quality & Certs', url: `${origin}/quality` },
+  ])
   return (
     <div className="bg-background text-foreground">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(bcSchema) }} />
       <PageHero
         eyebrow="Compliance & Audit Documentation"
         title="Quality Management & Individual Certificates"

@@ -65,7 +65,7 @@ export function SiteFooter({
       </div>
       <div className="border-t border-primary-foreground/20">
         <p className="mx-auto max-w-7xl px-4 py-5 text-xs text-primary-foreground/70 lg:px-8">
-          <span>&copy; {year} {tenant.legalName}</span>
+          <span>&copy; {year} {tenant.legalName.replace(/\.+$/, '')}. All rights reserved.</span>
         </p>
       </div>
     </footer>

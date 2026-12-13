@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Mail, MapPin, Phone, ShieldCheck } from 'lucide-react'
 import { loadPublicCatalog } from '@/lib/catalog'
+import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
 import { PageHero } from '@/components/site/section-heading'
 import { RfqForm } from '@/components/site/rfq-form'
 
@@ -10,12 +11,19 @@ export const metadata: Metadata = {
   title: 'Contact & Engineering RFQ Submission',
   description:
     'Submit pipe fitting welding, header manifold, prefabricated spool and Class D vessel specifications to Changshu Dazheng.',
+  alternates: { canonical: '/contact' },
 }
 
 export default async function ContactPage() {
   const catalog = await loadPublicCatalog('en')
+  const origin = `https://${catalog.tenant.domain || 'dazhengpiping.com'}`
+  const bcSchema = buildBreadcrumbSchema([
+    { name: 'Home', url: `${origin}/` },
+    { name: 'Contact', url: `${origin}/contact` },
+  ])
   return (
     <div className="bg-background text-foreground">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(bcSchema) }} />
       <PageHero
         eyebrow="Engineering Desk & RFQ"
         title="Submit Drawings & Pipe Welding Inquiries"

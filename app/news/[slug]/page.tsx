@@ -15,9 +15,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const catalog = await loadPublicCatalog('en')
     const article = catalog.articles.find((a) => a.slug === slug)
     if (!article) return { title: 'Article Not Found' }
+    const title = clampSeoText(article.seoTitle || article.title, 48)
+    const description = clampSeoText(article.seoDescription || article.excerpt, 155)
     return {
-      title: clampSeoText(article.seoTitle || article.title, 65),
-      description: clampSeoText(article.seoDescription || article.excerpt, 155),
+      title,
+      description,
+      alternates: { canonical: `/news/${article.slug}` },
+      ...(article.featuredImage
+        ? { openGraph: { title, description, url: `/news/${article.slug}`, images: [{ url: article.featuredImage, alt: article.title }] } }
+        : {}),
     }
   } catch {
     return { title: 'Technical Note' }
@@ -31,7 +37,7 @@ export default async function NewsDetailPage({ params }: { params: Promise<{ slu
   if (!article) notFound()
 
   const formal = resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null)
-  const origin = `https://${formal || catalog.tenant.domain || 'dazheng-pipe-welding.vercel.app'}`
+  const origin = `https://${formal || catalog.tenant.domain || 'dazhengpiping.com'}`
 
   const artSchema = buildArticleSchema({
     headline: article.title,

@@ -46,5 +46,38 @@
     "/about",
     "/news",
     "/contact"
-  ]
+  ],
+  "identity": {
+    "taskId": "20ec2a0e-88a9-42e7-b067-ae133db42e31",
+    "customerTenantId": "d1e86376-c129-4be7-bf66-9a16f8ade3d9",
+    "environmentId": "kznqbvcyehtjcsgkurso.supabase.co",
+    "deploymentSha": "cc95a41a0f6b8bd95c82c2232b92eea309095589"
+  },
+  "backendRegistration": {
+    "registered": true,
+    "guardVersion": "2",
+    "evidencePath": "deliverables/service-guard/backend-registration.json"
+  },
+  "productionVerification": {
+    "normal": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard/normal.json"
+    },
+    "simulatedExpired": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard/simulated-expired.json"
+    },
+    "renewalRecovery": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard/renewal-recovery.json"
+    },
+    "adminReachable": {
+      "result": "PASS",
+      "evidencePath": "deliverables/service-guard/admin-reachable.json"
+    }
+  },
+  "testResourceCleanup": {
+    "evidencePath": "deliverables/service-guard/test-resource-cleanup.json",
+    "ledgerRoot": "D:\\Cursor\\Grand\\huanqiu-admin\\deliverables\\test-resource-runs"
+  }
 }

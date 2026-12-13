@@ -8,14 +8,15 @@ import { ProductCatalogFilter } from '@/components/site/product-catalog-filter'
 export const revalidate = 60
 
 export const metadata: Metadata = {
-  title: 'Products — Pipe Fitting Welding, Manifolds & Vessels',
+  title: 'Pipe Fitting Welding & Assemblies',
   description:
     'Browse 8 custom pipe fitting welding, header manifold, prefabricated spool and Class D vessel series by Changshu Dazheng.',
+  alternates: { canonical: '/products' },
 }
 
 export default async function ProductsPage() {
   const catalog = await loadPublicCatalog('en')
-  const origin = `https://${catalog.tenant.domain || 'dazheng-pipe-welding.vercel.app'}`
+  const origin = `https://${catalog.tenant.domain || 'dazhengpiping.com'}`
   const bcSchema = buildBreadcrumbSchema([
     { name: 'Home', url: `${origin}/` },
     { name: 'Products', url: `${origin}/products` },

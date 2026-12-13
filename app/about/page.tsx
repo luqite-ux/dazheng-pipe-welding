@@ -4,21 +4,29 @@ import Link from 'next/link'
 import { ArrowRight, Building2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { loadPublicCatalog } from '@/lib/catalog'
+import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
 import { KPIS, PARTNERS, R2_URLS } from '@/lib/site-data-views'
 import { PageHero, SectionHeading } from '@/components/site/section-heading'
 
 export const revalidate = 60
 
 export const metadata: Metadata = {
-  title: 'About Changshu Dazheng Electromechanical Equipment Co., Ltd',
+  title: 'About Changshu Dazheng',
   description:
-    'Founded April 2017 in Changshu, Jiangsu (RMB 2,000,000 capital, 3,200 m² plant, 30 staff including 8 engineers and 12 welders).',
+    'Founded April 2017 in Changshu, Jiangsu with 3,200 m2 plant, 30 staff, 8 engineers, 12 welders and Class D vessel fabrication.',
+  alternates: { canonical: '/about' },
 }
 
 export default async function AboutPage() {
   const catalog = await loadPublicCatalog('en')
+  const origin = `https://${catalog.tenant.domain || 'dazhengpiping.com'}`
+  const bcSchema = buildBreadcrumbSchema([
+    { name: 'Home', url: `${origin}/` },
+    { name: 'About', url: `${origin}/about` },
+  ])
   return (
     <div className="bg-background text-foreground">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(bcSchema) }} />
       <PageHero
         eyebrow="Founded 2017 · Changshu, Suzhou"
         title={catalog.tenant.legalName}

@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { ArrowRight, FileText } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { loadPublicCatalog } from '@/lib/catalog'
+import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
 import { PageHero } from '@/components/site/section-heading'
 
 export const revalidate = 60
@@ -11,13 +12,20 @@ export const revalidate = 60
 export const metadata: Metadata = {
   title: 'News & Technical Updates',
   description: 'Technical fabrication notes, workshop releases and company dispatches from Changshu Dazheng.',
+  alternates: { canonical: '/news' },
 }
 
 export default async function NewsPage() {
   const catalog = await loadPublicCatalog('en')
+  const origin = `https://${catalog.tenant.domain || 'dazhengpiping.com'}`
+  const bcSchema = buildBreadcrumbSchema([
+    { name: 'Home', url: `${origin}/` },
+    { name: 'News', url: `${origin}/news` },
+  ])
 
   return (
     <div className="bg-background text-foreground">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(bcSchema) }} />
       <PageHero
         eyebrow="Updates & Field Notes"
         title="News & Technical Dispatches"

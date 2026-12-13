@@ -3,20 +3,29 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
+import { resolveCanonicalFormalHost } from '@/lib/seo/host-guard'
 import { BAYS, KPIS, WORKSHOP_EQUIPMENT } from '@/lib/site-data-views'
 import { PageHero, SectionHeading } from '@/components/site/section-heading'
 import { CountUpMetric } from '@/components/site/motion-reveal'
 import { FactoryBayGallery } from '@/components/site/factory-bay-gallery'
 
 export const metadata: Metadata = {
-  title: 'Manufacturing Workshop & 39+ Active Machine Ledger',
+  title: 'Manufacturing & Equipment Ledger',
   description:
-    'Explore Changshu Dazheng 3,200 m² plant with TD-G6024 tube laser cutting, GTH3030 seam welder, welding robots and 4DSB-10 pump.',
+    'Explore Changshu Dazheng 3,200 m2 plant with TD-G6024 tube laser cutting, GTH3030 seam welder, welding robots and 4DSB-10 pump.',
+  alternates: { canonical: '/factory' },
 }
 
 export default function FactoryPage() {
+  const origin = `https://${resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null) || 'dazhengpiping.com'}`
+  const bcSchema = buildBreadcrumbSchema([
+    { name: 'Home', url: `${origin}/` },
+    { name: 'Manufacturing', url: `${origin}/factory` },
+  ])
   return (
     <div className="bg-background text-foreground">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(bcSchema) }} />
       <PageHero
         eyebrow="Changshu Manufacturing Plant"
         title="Pipe Welding Bays & Workshop Machinery Ledger"

@@ -191,7 +191,7 @@ export const loadPublicCatalog = cache(async (locale = 'en', revalidateSeconds =
 
   const defaultLang = String(t.default_language || 'en')
   const phone = String(t.contact_phone || '+86 133-0157-0910')
-  const email = String(t.public_contact_email || t.contact_email || '13301570910@163.com')
+  const email = String(t.public_contact_email || t.contact_email || 'info@dazhengpiping.com')
 
   const tenant: StoreTenantProfile = {
     tenantId,

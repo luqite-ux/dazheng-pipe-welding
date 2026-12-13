@@ -26,9 +26,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const catalog = await loadPublicCatalog('en')
     const product = catalog.products.find((p) => p.slug === slug)
     if (!product) return { title: 'Product Not Found' }
+    const title = clampSeoText(product.seoTitle || `${product.name} (${product.sku})`, 48)
+    const description = clampSeoText(product.seoDescription || product.summary, 155)
     return {
-      title: clampSeoText(product.seoTitle || `${product.name} (${product.sku})`, 65),
-      description: clampSeoText(product.seoDescription || product.summary, 155),
+      title,
+      description,
+      alternates: { canonical: `/products/${product.slug}` },
+      openGraph: {
+        title,
+        description,
+        url: `/products/${product.slug}`,
+        images: [{ url: product.image, alt: product.name }],
+      },
     }
   } catch {
     return { title: 'Product Specification' }
@@ -43,7 +52,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
 
   const related = catalog.products.filter((p) => p.slug !== product.slug).slice(0, 4)
   const formal = resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null)
-  const origin = `https://${formal || catalog.tenant.domain || 'dazheng-pipe-welding.vercel.app'}`
+  const origin = `https://${formal || catalog.tenant.domain || 'dazhengpiping.com'}`
 
   const productSchema = buildB2BProductSchema({
     name: product.name,

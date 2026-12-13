@@ -10,6 +10,7 @@
       ]
     }
   ],
-  "decision": "undecided",
-  "items": []
+  "decision": "none",
+  "items": [],
+  "reason": "Bespoke pure #ffffff React 19 + Three.js pipe-welding configurator, CAD blueprint SVG fallback, and IntersectionObserver scroll reveal engineered natively for Changshu Dazheng."
 }

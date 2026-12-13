@@ -8,6 +8,7 @@ import { getSiteContent } from '@/lib/site-content/site-content'
 import { siteTypographyStyle } from '@/lib/site-content/typography'
 import { buildHostAwareRobotsMetadata, clampSeoText, resolveCanonicalFormalHost } from '@/lib/seo/host-guard'
 import { buildOrganizationAndWebsiteSchema, serializeJsonLd } from '@/lib/seo/schema'
+import { R2_URLS } from '@/lib/site-data-views'
 import { SiteHeader } from '@/components/site/header'
 import { SiteFooter } from '@/components/site/footer'
 import { AnalyticsListener } from '@/components/site/analytics-listener'
@@ -20,13 +21,14 @@ const FONT_MAP = { 'site-sans': 'var(--font-site-sans)' }
 
 export async function generateMetadata(): Promise<Metadata> {
   const formalHost = resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null)
-  const runtimeHost = formalHost || process.env.NEXT_PUBLIC_SITE_URL || 'https://dazheng-pipe-welding.vercel.app'
+  const runtimeHost = formalHost || process.env.NEXT_PUBLIC_SITE_URL || 'https://dazhengpiping.com'
   const origin = runtimeHost.startsWith('http') ? runtimeHost : `https://${runtimeHost}`
   const requestHost = new URL(origin).hostname
+  const ogImageUrl = R2_URLS['banner-1.jpg'] || `${origin}/images/banner-1.jpg`
 
-  let title = 'DAZHENGJIDIAN | Pipe Fitting Welding & Prefabricated Piping'
+  let title = 'DAZHENGJIDIAN | Pipe Fitting Welding & Prefabricated Spools'
   let description =
-    'Changshu Dazheng Electromechanical Equipment Co., Ltd fabricates pipe spools, header manifolds, Class D pressure vessels and process skids.'
+    'Custom pipe fitting welding, multi-branch header manifolds, Class D pressure vessels and process skids from Changshu Dazheng.'
   let keywords = 'pipe fitting welding, prefabricated piping spools, header manifold, Class D pressure vessel'
 
   try {
@@ -40,6 +42,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     metadataBase: new URL(origin),
+    alternates: {
+      canonical: '/',
+    },
     title: {
       default: title,
       template: '%s | DAZHENGJIDIAN',
@@ -47,6 +52,20 @@ export async function generateMetadata(): Promise<Metadata> {
     description,
     keywords: keywords.split(',').map((k) => k.trim()).filter(Boolean),
     robots: buildHostAwareRobotsMetadata({ requestHost, canonicalHost: formalHost }),
+    openGraph: {
+      type: 'website',
+      url: origin,
+      siteName: 'DAZHENGJIDIAN',
+      title,
+      description,
+      images: [{ url: ogImageUrl, width: 1600, height: 900, alt: 'Changshu Dazheng Pipe Fitting Welding' }],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      images: [ogImageUrl],
+    },
     icons: {
       icon: [
         { url: '/favicon.ico', sizes: 'any' },
@@ -100,7 +119,7 @@ export default async function RootLayout({
 
   const adminUrl = (process.env.NEXT_PUBLIC_ADMIN_URL || 'https://admin.globle-trade.com').trim().replace(/\/$/, '')
   const formalHost = resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null)
-  const siteOrigin = `https://${formalHost || catalog.tenant.domain || 'dazheng-pipe-welding.vercel.app'}`
+  const siteOrigin = `https://${formalHost || catalog.tenant.domain || 'dazhengpiping.com'}`
 
   const orgWebsiteLd = buildOrganizationAndWebsiteSchema({
     siteUrl: siteOrigin,

@@ -7,7 +7,7 @@ export const dynamic = 'force-dynamic'
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const hdrs = await headers()
-  const reqHost = hdrs.get('x-forwarded-host') || hdrs.get('host') || 'dazheng-pipe-welding.vercel.app'
+  const reqHost = hdrs.get('x-forwarded-host') || hdrs.get('host') || 'dazhengpiping.com'
   const formal = resolveCanonicalFormalHost(process.env.FORMAL_DOMAIN || null)
   const origin = `https://${formal || reqHost}`
 

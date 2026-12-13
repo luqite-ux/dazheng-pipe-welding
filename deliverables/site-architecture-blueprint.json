@@ -63,49 +63,49 @@
     {
       "customerProduct": "DZ-HM-500",
       "category": "Pipe Fitting & Header Manifold Welding",
-      "route": "/products/multi-branch-welded-header-manifold",
+      "route": "/products/dz-hm-500",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-SW-220",
       "category": "Pipe Fitting & Header Manifold Welding",
-      "route": "/products/tig-saddle-welded-pipe-branch-joint",
+      "route": "/products/dz-sw-220",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-PS-300",
       "category": "Pipe Fitting & Header Manifold Welding",
-      "route": "/products/rolled-stainless-pipe-spools-elbows",
+      "route": "/products/dz-ps-300",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-FL-450",
       "category": "Pipe Fitting & Header Manifold Welding",
-      "route": "/products/machined-weld-neck-pipe-flange-rings",
+      "route": "/products/dz-fl-450",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-HE-800",
       "category": "Pressure Vessels & Heat Exchangers",
-      "route": "/products/shell-and-tube-heat-exchanger-class-d",
+      "route": "/products/dz-he-800",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-VS-600",
       "category": "Pressure Vessels & Heat Exchangers",
-      "route": "/products/three-roll-formed-vessel-cylindrical-shell",
+      "route": "/products/dz-vs-600",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-CT-180",
       "category": "Custom Tube Manifolds, Ducts & Filters",
-      "route": "/products/copper-tube-sheet-square-flange-manifold",
+      "route": "/products/dz-ct-180",
       "source": "client product photo & RD-SN-09 equipment ledger"
     },
     {
       "customerProduct": "DZ-FB-150",
       "category": "Custom Tube Manifolds, Ducts & Filters",
-      "route": "/products/perforated-stainless-filter-basket-assembly",
+      "route": "/products/dz-fb-150",
       "source": "client product photo & RD-SN-09 equipment ledger"
     }
   ],
@@ -127,7 +127,7 @@
       ]
     },
     {
-      "sectionId": "interactive-3d-lab",
+      "sectionId": "three-welding-studio",
       "type": "process",
       "informationGain": "Interactive Three.js pipe-welding CAD lab",
       "purpose": "Demonstrate pipe header coping, TIG seam inspection & vessel fabrication in 3D on pure white studio ground",
@@ -143,7 +143,7 @@
       ]
     },
     {
-      "sectionId": "product-families",
+      "sectionId": "products",
       "type": "products",
       "informationGain": "Categorized welded assemblies & parameters",
       "purpose": "Allow buyers to inspect real parameters & add custom pipe specs to RFQ",
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "sectionId": "capability-counters",
+      "sectionId": "CountUpMetric",
       "type": "proof",
       "informationGain": "Verified plant metrics & capacity",
       "purpose": "Communicate scale factually (2017, 3,200 m2, 30 staff, 20-50 t/mo)",
@@ -175,7 +175,7 @@
       ]
     },
     {
-      "sectionId": "sticky-workshop",
+      "sectionId": "StickyProcessBays",
       "type": "capability",
       "informationGain": "Zone-by-zone pipe fabrication workflow",
       "purpose": "Pair real shop machinery photos (TD-G6024, GTH3030, YB-DC-80W, WII-16*2500, 4DSB-10) with cutting/welding steps",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "sectionId": "engineering-cases",
+      "sectionId": "cases",
       "type": "case",
       "informationGain": "Named project delivery evidence",
       "purpose": "Show completed Panjin, Huike Purge, Chemical Park & Huike Duct builds separately from product catalog",
@@ -207,7 +207,7 @@
       ]
     },
     {
-      "sectionId": "cooperative-partners",
+      "sectionId": "PARTNERS",
       "type": "proof",
       "informationGain": "Real industrial cooperative clients",
       "purpose": "Highlight all 6 named industrial partners (Haolong, Chuanhe, Kefeng, Huike, Eternal, ADEKA) cleanly",
@@ -223,7 +223,7 @@
       ]
     },
     {
-      "sectionId": "certificates-rail",
+      "sectionId": "CertGallery",
       "type": "quality",
       "informationGain": "Standalone statutory licenses & ISO 9001",
       "purpose": "Display every verified certificate individually with inspection lightbox",
@@ -255,7 +255,7 @@
       ]
     },
     {
-      "sectionId": "final-rfq",
+      "sectionId": "rfq",
       "type": "form",
       "informationGain": "Technical drawing inquiry & direct channels",
       "purpose": "Collect pipe specs, alloys & drawings under independent CAPTCHA scope",
