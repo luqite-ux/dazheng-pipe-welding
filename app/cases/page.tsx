@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
 import { ArrowRight, Building2, CheckCircle2, MapPin } from 'lucide-react'
 import { Button } from '@/components/ui/button'
@@ -7,6 +6,7 @@ import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
 import { resolveCanonicalFormalHost } from '@/lib/seo/host-guard'
 import { CASES, PARTNERS } from '@/lib/site-data-views'
 import { PageHero, SectionHeading } from '@/components/site/section-heading'
+import { CaseGalleryMedia } from '@/components/site/case-gallery-media'
 
 export const metadata: Metadata = {
   title: 'Engineering Cases & Cooperative Partners',
@@ -37,32 +37,7 @@ export default function CasesPage() {
               key={item.slug}
               className="grid overflow-hidden rounded-2xl border border-border bg-background lg:grid-cols-12"
             >
-              <div className="flex flex-col border-b border-border bg-background lg:col-span-5 lg:border-b-0 lg:border-r">
-                <div className="relative min-h-[260px] flex-1 bg-background">
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    fill
-                    sizes="(min-width:1024px) 42vw, 100vw"
-                    className="object-cover"
-                  />
-                </div>
-                {item.gallery.length > 1 && (
-                  <div className="grid grid-cols-4 gap-2 border-t border-border p-3 bg-background">
-                    {item.gallery.map((gUrl, gIdx) => (
-                      <div key={gUrl} className="relative aspect-[4/3] overflow-hidden rounded-lg border border-border bg-background">
-                        <Image
-                          src={gUrl}
-                          alt={`${item.title} photo ${gIdx + 1}`}
-                          fill
-                          sizes="120px"
-                          className="object-cover"
-                        />
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
+              <CaseGalleryMedia title={item.title} image={item.image} gallery={item.gallery} />
 
               <div className="flex flex-col justify-between p-6 lg:col-span-7 lg:p-8">
                 <div>
