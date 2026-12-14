@@ -7,13 +7,22 @@ import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog'
 import { CERTS, type CertItem } from '@/lib/site-data-views'
 
-export function CertGallery({ compact = false }: { compact?: boolean }) {
+export function CertGallery({
+  compact = false,
+  excludeIds = [],
+}: {
+  compact?: boolean
+  excludeIds?: string[]
+}) {
   const [selected, setSelected] = useState<CertItem | null>(null)
+  const items = excludeIds.length > 0 ? CERTS.filter((c) => !excludeIds.includes(c.id)) : CERTS
+  const gridClass =
+    items.length === 3 ? 'grid gap-6 md:grid-cols-3' : 'grid gap-6 md:grid-cols-2 lg:grid-cols-4'
 
   return (
     <>
-      <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-        {CERTS.map((cert) => (
+      <div className={gridClass}>
+        {items.map((cert) => (
           <article
             key={cert.id}
             className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-background"

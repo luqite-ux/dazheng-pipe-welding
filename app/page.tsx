@@ -254,8 +254,8 @@ export default async function HomePage() {
           <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <SectionHeading
               eyebrow="Verified Qualifications"
-              title="Every Certificate & License Presented Individually"
-              description="ISO 9001:2015 bilingual quality certificates, PRC Class D Stationary Pressure Vessel license and business registration presented separately for buyer compliance auditing."
+              title="Every Quality Certificate & Production License Presented Individually"
+              description="ISO 9001:2015 bilingual quality certificates and PRC Class D Stationary Pressure Vessel production license presented separately for buyer compliance auditing."
             />
             <Button asChild variant="outline" className="shrink-0 rounded-full border-border bg-background text-primary hover:border-primary">
               <Link href="/quality">
@@ -265,7 +265,7 @@ export default async function HomePage() {
           </div>
 
           <MotionReveal className="mt-10">
-            <CertGallery compact />
+            <CertGallery compact excludeIds={['business-license']} />
           </MotionReveal>
         </div>
       </section>
