@@ -1,6 +1,7 @@
 'use client'
 
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { Search } from 'lucide-react'
 import { Input } from '@/components/ui/input'
 import type { StoreCategory, StoreProduct } from '@/lib/catalog'
@@ -13,8 +14,24 @@ export function ProductCatalogFilter({
   categories: StoreCategory[]
   products: StoreProduct[]
 }) {
-  const [selectedCat, setSelectedCat] = useState<'all' | string>('all')
+  const router = useRouter()
+  const searchParams = useSearchParams()
+  const categoryParam = searchParams.get('category')
+  const validSlugs = useMemo(() => new Set(categories.map((c) => c.slug)), [categories])
+  const resolvedParam = categoryParam && validSlugs.has(categoryParam) ? categoryParam : 'all'
+
+  const [selectedCat, setSelectedCat] = useState<'all' | string>(resolvedParam)
   const [query, setQuery] = useState('')
+
+  useEffect(() => {
+    setSelectedCat(resolvedParam)
+  }, [resolvedParam])
+
+  const handleSelectCategory = (slug: 'all' | string) => {
+    setSelectedCat(slug)
+    const target = slug === 'all' ? '/products' : `/products?category=${encodeURIComponent(slug)}`
+    router.replace(target, { scroll: false })
+  }
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase()
@@ -33,7 +50,7 @@ export function ProductCatalogFilter({
             type="button"
             role="tab"
             aria-selected={selectedCat === 'all'}
-            onClick={() => setSelectedCat('all')}
+            onClick={() => handleSelectCategory('all')}
             className={`rounded-full border px-4 py-2 text-xs font-medium ${
               selectedCat === 'all'
                 ? 'border-primary bg-primary text-primary-foreground'
@@ -48,7 +65,7 @@ export function ProductCatalogFilter({
               type="button"
               role="tab"
               aria-selected={selectedCat === c.slug}
-              onClick={() => setSelectedCat(c.slug)}
+              onClick={() => handleSelectCategory(c.slug)}
               className={`rounded-full border px-4 py-2 text-xs font-medium ${
                 selectedCat === c.slug
                   ? 'border-primary bg-primary text-primary-foreground'

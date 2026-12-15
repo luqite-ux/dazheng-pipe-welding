@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Suspense } from 'react'
 import { loadPublicCatalog } from '@/lib/catalog'
 import { buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
 import { EQUIPMENT } from '@/lib/site-data-views'
@@ -10,7 +11,7 @@ export const revalidate = 60
 export const metadata: Metadata = {
   title: 'Pipe Fitting Welding & Assemblies',
   description:
-    'Browse 8 custom pipe fitting welding, header manifold, prefabricated spool and Class D vessel series by Changshu Dazheng.',
+    'Browse custom pipe fitting welding, header manifold, prefabricated spool and Class D vessel series by Changshu Dazheng.',
   alternates: { canonical: '/products' },
 }
 
@@ -33,7 +34,9 @@ export default async function ProductsPage() {
 
       <section className="border-b border-border bg-background py-14 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
-          <ProductCatalogFilter categories={catalog.categories} products={catalog.products} />
+          <Suspense fallback={null}>
+            <ProductCatalogFilter categories={catalog.categories} products={catalog.products} />
+          </Suspense>
         </div>
       </section>
 

@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Image from 'next/image'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ArrowLeft, ArrowRight, CheckCircle2, ShieldCheck, Wrench } from 'lucide-react'
@@ -7,6 +6,7 @@ import { loadPublicCatalog } from '@/lib/catalog'
 import { buildB2BProductSchema, buildBreadcrumbSchema, serializeJsonLd } from '@/lib/seo/schema'
 import { clampSeoText, resolveCanonicalFormalHost } from '@/lib/seo/host-guard'
 import { ProductDetailActions } from '@/components/site/product-detail-actions'
+import { ProductGallery } from '@/components/site/product-gallery'
 import { ProductCard } from '@/components/site/product-card'
 
 export const revalidate = 60
@@ -90,16 +90,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       <section className="border-b border-border bg-background py-10 lg:py-14">
         <div className="mx-auto grid max-w-7xl items-center gap-8 px-4 lg:grid-cols-12 lg:gap-12 lg:px-8">
           <div className="lg:col-span-6">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl border border-border bg-background">
-              <Image
-                src={product.image}
-                alt={`${product.name} ${product.sku}`}
-                fill
-                priority
-                sizes="(min-width:1024px) 48vw, 100vw"
-                className="object-cover"
-              />
-            </div>
+            <ProductGallery images={product.galleryImages} alt={`${product.name} ${product.sku}`} />
           </div>
 
           <div className="flex flex-col lg:col-span-6">

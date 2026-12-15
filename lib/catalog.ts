@@ -26,6 +26,7 @@ export interface StoreProduct {
   categorySlug: string
   categoryName: string
   image: string
+  galleryImages: string[]
   summary: string
   overview: string
   materials: string[]
@@ -274,6 +275,11 @@ export const loadPublicCatalog = cache(async (locale = 'en', revalidateSeconds =
     const catSlug = String(p.category_slug || 'pipe-fitting')
     const seoTitle = pickI18nString(extra.seo_title_i18n, locale, defaultLang, '')
     const seoDesc = pickI18nString(extra.seo_description_i18n, locale, defaultLang, '')
+    const primaryImage = String(p.image_url || '/images/product-header-manifold.jpg')
+    const rawGallery = Array.isArray(extra.gallery_images)
+      ? extra.gallery_images.map((x) => String(x ?? '').trim()).filter(Boolean)
+      : []
+    const galleryImages = Array.from(new Set([primaryImage, ...rawGallery]))
 
     return {
       id: String(p.id),
@@ -282,7 +288,8 @@ export const loadPublicCatalog = cache(async (locale = 'en', revalidateSeconds =
       name: pickI18nString(p.name_i18n, locale, defaultLang, String(p.name_en || p.name || '')),
       categorySlug: catSlug,
       categoryName: catNameBySlug.get(catSlug) || String(p.category || ''),
-      image: String(p.image_url || '/images/product-header-manifold.jpg'),
+      image: primaryImage,
+      galleryImages,
       summary: pickI18nString(p.description_i18n, locale, defaultLang, String(p.description_en || p.description || '')),
       overview: pickI18nString(p.overview_i18n, locale, defaultLang, String(p.overview_en || p.overview || '')),
       materials: Array.isArray(extra.materials) ? extra.materials.map(String) : ['SUS 304', 'SUS 316L', 'Carbon Steel'],

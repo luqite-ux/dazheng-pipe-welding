@@ -45,12 +45,18 @@ function MegaMenu({
             View All Products &amp; Equipment Matrix &rarr;
           </Link>
         </div>
-        <div className="grid grid-cols-3 gap-0">
+        <div className="grid max-h-[70vh] grid-cols-3 gap-0 overflow-y-auto">
           {categories.map((cat, i) => {
             const items = products.filter((p) => p.categorySlug === cat.slug)
             return (
               <div key={cat.slug} className={`p-5 ${i > 0 ? 'border-l border-border' : ''}`}>
-                <p className="text-sm font-semibold text-primary text-balance">{cat.name}</p>
+                <Link
+                  href={`/products?category=${encodeURIComponent(cat.slug)}`}
+                  onClick={onNavigate}
+                  className="block text-sm font-semibold text-primary text-balance hover:text-brand hover:underline"
+                >
+                  {cat.name}
+                </Link>
                 <ul className="mt-4 flex flex-col gap-3">
                   {items.map((p) => (
                     <li key={p.slug}>
@@ -119,9 +125,13 @@ export function SiteHeader({
     }
   }, [])
 
+  const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href))
+
   const linkCls = (href: string) =>
-    `hq-typography rounded-full px-3 py-2 text-sm transition-colors hover:text-brand ${
-      (href === '/' ? pathname === '/' : pathname.startsWith(href)) ? 'text-primary font-semibold' : 'text-foreground'
+    `hq-typography rounded-full px-3.5 py-2 text-sm transition-colors ${
+      isActive(href)
+        ? 'bg-sky-100 text-[#0369a1] font-semibold ring-1 ring-brand/30'
+        : 'text-foreground hover:bg-sky-50/80 hover:text-[#0369a1]'
     }`
 
   return (
@@ -138,8 +148,8 @@ export function SiteHeader({
           />
         </Link>
 
-        <nav aria-label="Primary" className="hidden flex-1 items-center justify-center lg:flex">
-          <Link href="/" style={navTypographyStyle} className={linkCls('/')}>
+        <nav aria-label="Primary" className="hidden flex-1 items-center justify-center gap-1 lg:flex">
+          <Link href="/" style={navTypographyStyle} aria-current={isActive('/') ? 'page' : undefined} className={linkCls('/')}>
             Home
           </Link>
           <div ref={wrapRef} className="relative" onMouseEnter={() => setMega(true)} onMouseLeave={() => setMega(false)}>
@@ -147,6 +157,7 @@ export function SiteHeader({
               type="button"
               aria-expanded={mega}
               aria-haspopup="true"
+              aria-current={isActive('/products') ? 'page' : undefined}
               onClick={() => setMega((v) => !v)}
               style={navTypographyStyle}
               className={`${linkCls('/products')} inline-flex items-center gap-1`}
@@ -159,7 +170,7 @@ export function SiteHeader({
           {links
             .filter((n) => n.href !== '/' && n.href !== '/products')
             .map((n) => (
-              <Link key={n.href} href={n.href} style={navTypographyStyle} className={linkCls(n.href)}>
+              <Link key={n.href} href={n.href} style={navTypographyStyle} aria-current={isActive(n.href) ? 'page' : undefined} className={linkCls(n.href)}>
                 {n.label}
               </Link>
             ))}
@@ -193,7 +204,7 @@ export function SiteHeader({
                 <SheetTitle className="text-primary">Menu</SheetTitle>
               </SheetHeader>
               <nav aria-label="Mobile" className="flex flex-col px-4 pb-8">
-                <Link href="/" className="border-b border-border py-3 text-base">
+                <Link href="/" className={`border-b border-border py-3 text-base ${isActive('/') ? 'font-semibold text-[#0369a1]' : ''}`}>
                   Home
                 </Link>
                 <Link href="/products" className="mt-4 flex items-center justify-between border-b border-border py-2 text-sm font-semibold text-primary">
@@ -219,7 +230,7 @@ export function SiteHeader({
                 {links
                   .filter((n) => n.href !== '/' && n.href !== '/products')
                   .map((n) => (
-                    <Link key={n.href} href={n.href} className="border-b border-border py-3 text-base">
+                    <Link key={n.href} href={n.href} className={`border-b border-border py-3 text-base ${isActive(n.href) ? 'font-semibold text-[#0369a1]' : ''}`}>
                       {n.label}
                     </Link>
                   ))}

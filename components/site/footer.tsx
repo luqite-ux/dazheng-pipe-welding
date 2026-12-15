@@ -36,7 +36,7 @@ export function SiteFooter({
           <ul className="mt-4 flex flex-col gap-2 text-sm">
             {categories.map((c) => (
               <li key={c.slug}>
-                <Link href="/products" className="hover:underline">
+                <Link href={`/products?category=${encodeURIComponent(c.slug)}`} className="hover:underline">
                   {c.name}
                 </Link>
               </li>
